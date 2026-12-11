@@ -105,8 +105,8 @@ analytics:
 author:
   name             : "Linh Ho"
   avatar           : "/assets/images/Linh_Ho_portrait.jpg" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "PhD. in Meteorology"
-  location         : "Cologne, Germany"
+  bio              : "PhD. in Meteorology. Postdoc in Renewable Energy"
+  location         : "The Hague, Netherlands"
   email            : "linh.hotranthuy@gmail.com"
   links:
     - label: "Email"
